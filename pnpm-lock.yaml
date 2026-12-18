@@ -79,13 +79,13 @@ importers:
   playground:
     dependencies:
       better-auth:
-        specifier: ^1.7.24
+        specifier: ^1.7.30
         version: 1.7.30(vitest@5.1.2)
       nitro-better-auth:
         specifier: workspace:*
         version: link:..
       nitropack:
-        specifier: ^2.13.6
+        specifier: ^2.14.0
         version: 2.14.0(acorn@8.18.0)(rolldown@1.4.0)(supports-color@10.2.2)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0))
 
 packages:
